@@ -60,8 +60,4 @@ Why businesses trust us:
 
 Partner with J3K Technologies to take control of your IT environment. Our expertise in IT performance optimization, proactive IT maintenance services, and streamlined IT operations helps businesses minimize downtime, improve efficiency, and achieve long-term growth. Contact us today to customize an IT solution that fits your business needs.
 
----
-
-This repository provides insights, examples, and resources to showcase how J3K Technologies enables organizations to maintain a secure, efficient, and future-ready IT environment.
-
 
